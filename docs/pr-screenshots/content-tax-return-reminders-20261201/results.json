@@ -1,0 +1,1188 @@
+[
+  {
+    "page": "post",
+    "size": "280",
+    "w": 280,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 280,
+      "inner": 280
+    },
+    "pass": false
+  },
+  {
+    "page": "post",
+    "size": "344",
+    "w": 344,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"\" vs navwrap",
+      "overlap scroll H1 y=10 navwrap",
+      "overlap scroll H1 y=59 drawer"
+    ],
+    "scroll": {
+      "scrollW": 344,
+      "inner": 344
+    },
+    "pass": false
+  },
+  {
+    "page": "post",
+    "size": "360",
+    "w": 360,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 360,
+      "inner": 360
+    },
+    "pass": false
+  },
+  {
+    "page": "post",
+    "size": "390",
+    "w": 390,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 390,
+      "inner": 390
+    },
+    "pass": false
+  },
+  {
+    "page": "post",
+    "size": "414",
+    "w": 414,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 414,
+      "inner": 414
+    },
+    "pass": false
+  },
+  {
+    "page": "post",
+    "size": "540",
+    "w": 540,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 540,
+      "inner": 540
+    },
+    "pass": false
+  },
+  {
+    "page": "post",
+    "size": "673",
+    "w": 673,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 673,
+      "inner": 673
+    },
+    "pass": false
+  },
+  {
+    "page": "post",
+    "size": "768",
+    "w": 768,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"Enquire Now\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 768,
+      "inner": 768
+    },
+    "pass": false
+  },
+  {
+    "page": "post",
+    "size": "884",
+    "w": 884,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"Enquire Now\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 884,
+      "inner": 884
+    },
+    "pass": false
+  },
+  {
+    "page": "post",
+    "size": "1024",
+    "w": 1024,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"Enquire Now\" vs navwrap",
+      "overlap scroll H2 y=19 navwrap",
+      "overlap scroll H2 y=23 drawer",
+      "overlap scroll H2 y=19 navwrap",
+      "overlap scroll H2 y=23 drawer"
+    ],
+    "scroll": {
+      "scrollW": 1024,
+      "inner": 1024
+    },
+    "pass": false
+  },
+  {
+    "page": "post",
+    "size": "1114",
+    "w": 1114,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"Enquire Now\" vs navwrap",
+      "overlap scroll H2 y=18 navwrap",
+      "overlap scroll H2 y=26 drawer",
+      "overlap scroll H2 y=18 navwrap",
+      "overlap scroll H2 y=26 drawer"
+    ],
+    "scroll": {
+      "scrollW": 1114,
+      "inner": 1114
+    },
+    "pass": false
+  },
+  {
+    "page": "post",
+    "size": "1280",
+    "w": 1280,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"Enquire Now\" vs navwrap",
+      "overlap scroll H2 y=19 navwrap",
+      "overlap scroll H2 y=25 drawer",
+      "overlap scroll H2 y=19 navwrap",
+      "overlap scroll H2 y=25 drawer"
+    ],
+    "scroll": {
+      "scrollW": 1280,
+      "inner": 1280
+    },
+    "pass": false
+  },
+  {
+    "page": "post",
+    "size": "740x360",
+    "w": 740,
+    "h": 360,
+    "fails": [
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"Enquire Now\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 740,
+      "inner": 740
+    },
+    "pass": false
+  },
+  {
+    "page": "blog",
+    "size": "280",
+    "w": 280,
+    "h": 800,
+    "fails": [
+      "font 14.5px \"How Australian accounting practices run \"",
+      "font 14.5px \"How Australian accounting and finance te\"",
+      "font 14.5px \"How CFOs and accounting practices can us\"",
+      "font 14.5px \"How Australian accounting practices can \"",
+      "font 14.5px \"A practical technology roadmap for Austr\"",
+      "font 14.5px \"How Australian accounting practices can \"",
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 280,
+      "inner": 280
+    },
+    "pass": false
+  },
+  {
+    "page": "blog",
+    "size": "344",
+    "w": 344,
+    "h": 800,
+    "fails": [
+      "font 14.5px \"How Australian accounting practices run \"",
+      "font 14.5px \"How Australian accounting and finance te\"",
+      "font 14.5px \"How CFOs and accounting practices can us\"",
+      "font 14.5px \"How Australian accounting practices can \"",
+      "font 14.5px \"A practical technology roadmap for Austr\"",
+      "font 14.5px \"How Australian accounting practices can \"",
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 344,
+      "inner": 344
+    },
+    "pass": false
+  },
+  {
+    "page": "blog",
+    "size": "360",
+    "w": 360,
+    "h": 800,
+    "fails": [
+      "font 14.5px \"How Australian accounting practices run \"",
+      "font 14.5px \"How Australian accounting and finance te\"",
+      "font 14.5px \"How CFOs and accounting practices can us\"",
+      "font 14.5px \"How Australian accounting practices can \"",
+      "font 14.5px \"A practical technology roadmap for Austr\"",
+      "font 14.5px \"How Australian accounting practices can \"",
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 360,
+      "inner": 360
+    },
+    "pass": false
+  },
+  {
+    "page": "blog",
+    "size": "390",
+    "w": 390,
+    "h": 800,
+    "fails": [
+      "font 14.5px \"How Australian accounting practices run \"",
+      "font 14.5px \"How Australian accounting and finance te\"",
+      "font 14.5px \"How CFOs and accounting practices can us\"",
+      "font 14.5px \"How Australian accounting practices can \"",
+      "font 14.5px \"A practical technology roadmap for Austr\"",
+      "font 14.5px \"How Australian accounting practices can \"",
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 390,
+      "inner": 390
+    },
+    "pass": false
+  },
+  {
+    "page": "blog",
+    "size": "414",
+    "w": 414,
+    "h": 800,
+    "fails": [
+      "font 14.5px \"How Australian accounting practices run \"",
+      "font 14.5px \"How Australian accounting and finance te\"",
+      "font 14.5px \"How CFOs and accounting practices can us\"",
+      "font 14.5px \"How Australian accounting practices can \"",
+      "font 14.5px \"A practical technology roadmap for Austr\"",
+      "font 14.5px \"How Australian accounting practices can \"",
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 414,
+      "inner": 414
+    },
+    "pass": false
+  },
+  {
+    "page": "blog",
+    "size": "540",
+    "w": 540,
+    "h": 800,
+    "fails": [
+      "font 14.5px \"How Australian accounting practices run \"",
+      "font 14.5px \"How Australian accounting and finance te\"",
+      "font 14.5px \"How CFOs and accounting practices can us\"",
+      "font 14.5px \"How Australian accounting practices can \"",
+      "font 14.5px \"A practical technology roadmap for Austr\"",
+      "font 14.5px \"How Australian accounting practices can \"",
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 540,
+      "inner": 540
+    },
+    "pass": false
+  },
+  {
+    "page": "blog",
+    "size": "673",
+    "w": 673,
+    "h": 800,
+    "fails": [
+      "font 14.5px \"How Australian accounting practices run \"",
+      "font 14.5px \"How Australian accounting and finance te\"",
+      "font 14.5px \"How CFOs and accounting practices can us\"",
+      "font 14.5px \"How Australian accounting practices can \"",
+      "font 14.5px \"A practical technology roadmap for Austr\"",
+      "font 14.5px \"How Australian accounting practices can \"",
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 673,
+      "inner": 673
+    },
+    "pass": false
+  },
+  {
+    "page": "blog",
+    "size": "768",
+    "w": 768,
+    "h": 800,
+    "fails": [
+      "font 14.5px \"How Australian accounting practices run \"",
+      "font 14.5px \"How Australian accounting and finance te\"",
+      "font 14.5px \"How CFOs and accounting practices can us\"",
+      "font 14.5px \"How Australian accounting practices can \"",
+      "font 14.5px \"A practical technology roadmap for Austr\"",
+      "font 14.5px \"How Australian accounting practices can \"",
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"Enquire Now\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 768,
+      "inner": 768
+    },
+    "pass": false
+  },
+  {
+    "page": "blog",
+    "size": "884",
+    "w": 884,
+    "h": 800,
+    "fails": [
+      "font 14.5px \"How Australian accounting practices run \"",
+      "font 14.5px \"How Australian accounting and finance te\"",
+      "font 14.5px \"How CFOs and accounting practices can us\"",
+      "font 14.5px \"How Australian accounting practices can \"",
+      "font 14.5px \"A practical technology roadmap for Austr\"",
+      "font 14.5px \"How Australian accounting practices can \"",
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"Enquire Now\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 884,
+      "inner": 884
+    },
+    "pass": false
+  },
+  {
+    "page": "blog",
+    "size": "1024",
+    "w": 1024,
+    "h": 800,
+    "fails": [
+      "font 14.5px \"How Australian accounting practices run \"",
+      "font 14.5px \"How Australian accounting and finance te\"",
+      "font 14.5px \"How CFOs and accounting practices can us\"",
+      "font 14.5px \"How Australian accounting practices can \"",
+      "font 14.5px \"A practical technology roadmap for Austr\"",
+      "font 14.5px \"How Australian accounting practices can \"",
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"Enquire Now\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 1024,
+      "inner": 1024
+    },
+    "pass": false
+  },
+  {
+    "page": "blog",
+    "size": "1114",
+    "w": 1114,
+    "h": 800,
+    "fails": [
+      "font 14.5px \"How Australian accounting practices run \"",
+      "font 14.5px \"How Australian accounting and finance te\"",
+      "font 14.5px \"How CFOs and accounting practices can us\"",
+      "font 14.5px \"How Australian accounting practices can \"",
+      "font 14.5px \"A practical technology roadmap for Austr\"",
+      "font 14.5px \"How Australian accounting practices can \"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"Enquire Now\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 1114,
+      "inner": 1114
+    },
+    "pass": false
+  },
+  {
+    "page": "blog",
+    "size": "1280",
+    "w": 1280,
+    "h": 800,
+    "fails": [
+      "font 14.5px \"How Australian accounting practices run \"",
+      "font 14.5px \"How Australian accounting and finance te\"",
+      "font 14.5px \"How CFOs and accounting practices can us\"",
+      "font 14.5px \"How Australian accounting practices can \"",
+      "font 14.5px \"A practical technology roadmap for Austr\"",
+      "font 14.5px \"How Australian accounting practices can \"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"Enquire Now\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 1280,
+      "inner": 1280
+    },
+    "pass": false
+  },
+  {
+    "page": "blog",
+    "size": "740x360",
+    "w": 740,
+    "h": 360,
+    "fails": [
+      "font 14.5px \"How Australian accounting practices run \"",
+      "font 14.5px \"How Australian accounting and finance te\"",
+      "font 14.5px \"How CFOs and accounting practices can us\"",
+      "font 14.5px \"How Australian accounting practices can \"",
+      "font 14.5px \"A practical technology roadmap for Austr\"",
+      "font 14.5px \"How Australian accounting practices can \"",
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"Enquire Now\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 740,
+      "inner": 740
+    },
+    "pass": false
+  },
+  {
+    "page": "services",
+    "size": "280",
+    "w": 280,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 280,
+      "inner": 280
+    },
+    "pass": false
+  },
+  {
+    "page": "services",
+    "size": "344",
+    "w": 344,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 344,
+      "inner": 344
+    },
+    "pass": false
+  },
+  {
+    "page": "services",
+    "size": "360",
+    "w": 360,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 360,
+      "inner": 360
+    },
+    "pass": false
+  },
+  {
+    "page": "services",
+    "size": "390",
+    "w": 390,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 390,
+      "inner": 390
+    },
+    "pass": false
+  },
+  {
+    "page": "services",
+    "size": "414",
+    "w": 414,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 414,
+      "inner": 414
+    },
+    "pass": false
+  },
+  {
+    "page": "services",
+    "size": "540",
+    "w": 540,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 540,
+      "inner": 540
+    },
+    "pass": false
+  },
+  {
+    "page": "services",
+    "size": "673",
+    "w": 673,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 673,
+      "inner": 673
+    },
+    "pass": false
+  },
+  {
+    "page": "services",
+    "size": "768",
+    "w": 768,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"Enquire Now\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 768,
+      "inner": 768
+    },
+    "pass": false
+  },
+  {
+    "page": "services",
+    "size": "884",
+    "w": 884,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"Enquire Now\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 884,
+      "inner": 884
+    },
+    "pass": false
+  },
+  {
+    "page": "services",
+    "size": "1024",
+    "w": 1024,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"Enquire Now\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 1024,
+      "inner": 1024
+    },
+    "pass": false
+  },
+  {
+    "page": "services",
+    "size": "1114",
+    "w": 1114,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"Enquire Now\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 1114,
+      "inner": 1114
+    },
+    "pass": false
+  },
+  {
+    "page": "services",
+    "size": "1280",
+    "w": 1280,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"Enquire Now\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 1280,
+      "inner": 1280
+    },
+    "pass": false
+  },
+  {
+    "page": "services",
+    "size": "740x360",
+    "w": 740,
+    "h": 360,
+    "fails": [
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"Enquire Now\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 740,
+      "inner": 740
+    },
+    "pass": false
+  },
+  {
+    "page": "deploy",
+    "size": "280",
+    "w": 280,
+    "h": 800,
+    "fails": [
+      "font 14px \"Entity relationship:Sharktech Global >La\"",
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 280,
+      "inner": 280
+    },
+    "pass": false
+  },
+  {
+    "page": "deploy",
+    "size": "344",
+    "w": 344,
+    "h": 800,
+    "fails": [
+      "font 14px \"Entity relationship:Sharktech Global >La\"",
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"\" vs navwrap",
+      "error locator.scrollIntoViewIfNeeded: Timeout 29996.92199999999ms exceeded.\nCall log:\n  - attempting scroll into view action\n    2 × waiting for element to be stable\n      - element is not stable\n    - retrying scroll into view action\n    - waiting 20ms\n    2 × waiting for element to be stable\n      - element is not stable\n    - retrying scroll into view action\n      - waiting 100ms\n    56 × waiting for element to be stable\n       - element is not stable\n     - retrying scroll into view action\n       - waiting 500ms\n"
+    ],
+    "scroll": {
+      "scrollW": 344,
+      "inner": 344
+    },
+    "pass": false
+  },
+  {
+    "page": "deploy",
+    "size": "360",
+    "w": 360,
+    "h": 800,
+    "fails": [
+      "font 14px \"Entity relationship:Sharktech Global >La\"",
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 360,
+      "inner": 360
+    },
+    "pass": false
+  },
+  {
+    "page": "deploy",
+    "size": "390",
+    "w": 390,
+    "h": 800,
+    "fails": [
+      "font 14px \"Entity relationship:Sharktech Global >La\"",
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 390,
+      "inner": 390
+    },
+    "pass": false
+  },
+  {
+    "page": "deploy",
+    "size": "414",
+    "w": 414,
+    "h": 800,
+    "fails": [
+      "font 14px \"Entity relationship:Sharktech Global >La\"",
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 414,
+      "inner": 414
+    },
+    "pass": false
+  },
+  {
+    "page": "deploy",
+    "size": "540",
+    "w": 540,
+    "h": 800,
+    "fails": [
+      "font 14px \"Entity relationship:Sharktech Global >La\"",
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 540,
+      "inner": 540
+    },
+    "pass": false
+  },
+  {
+    "page": "deploy",
+    "size": "673",
+    "w": 673,
+    "h": 800,
+    "fails": [
+      "font 14px \"Entity relationship:Sharktech Global >La\"",
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 673,
+      "inner": 673
+    },
+    "pass": false
+  },
+  {
+    "page": "deploy",
+    "size": "768",
+    "w": 768,
+    "h": 800,
+    "fails": [
+      "font 14px \"Entity relationship:Sharktech Global >La\"",
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"Enquire Now\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 768,
+      "inner": 768
+    },
+    "pass": false
+  },
+  {
+    "page": "deploy",
+    "size": "884",
+    "w": 884,
+    "h": 800,
+    "fails": [
+      "font 14px \"Entity relationship:Sharktech Global >La\"",
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"Enquire Now\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 884,
+      "inner": 884
+    },
+    "pass": false
+  },
+  {
+    "page": "deploy",
+    "size": "1024",
+    "w": 1024,
+    "h": 800,
+    "fails": [
+      "font 14px \"Entity relationship:Sharktech Global >La\"",
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"Enquire Now\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 1024,
+      "inner": 1024
+    },
+    "pass": false
+  },
+  {
+    "page": "deploy",
+    "size": "1114",
+    "w": 1114,
+    "h": 800,
+    "fails": [
+      "font 14px \"Entity relationship:Sharktech Global >La\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"Enquire Now\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 1114,
+      "inner": 1114
+    },
+    "pass": false
+  },
+  {
+    "page": "deploy",
+    "size": "1280",
+    "w": 1280,
+    "h": 800,
+    "fails": [
+      "font 14px \"Entity relationship:Sharktech Global >La\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"Enquire Now\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 1280,
+      "inner": 1280
+    },
+    "pass": false
+  },
+  {
+    "page": "deploy",
+    "size": "740x360",
+    "w": 740,
+    "h": 360,
+    "fails": [
+      "font 14px \"Entity relationship:Sharktech Global >La\"",
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"Enquire Now\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 740,
+      "inner": 740
+    },
+    "pass": false
+  },
+  {
+    "page": "howto",
+    "size": "280",
+    "w": 280,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"\" vs navwrap",
+      "overlap scroll H2 y=13 navwrap",
+      "overlap scroll H2 y=13 navwrap"
+    ],
+    "scroll": {
+      "scrollW": 280,
+      "inner": 280
+    },
+    "pass": false
+  },
+  {
+    "page": "howto",
+    "size": "344",
+    "w": 344,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"\" vs navwrap",
+      "overlap scroll H2 y=7 navwrap"
+    ],
+    "scroll": {
+      "scrollW": 344,
+      "inner": 344
+    },
+    "pass": false
+  },
+  {
+    "page": "howto",
+    "size": "360",
+    "w": 360,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"\" vs navwrap",
+      "overlap scroll H2 y=6 navwrap"
+    ],
+    "scroll": {
+      "scrollW": 360,
+      "inner": 360
+    },
+    "pass": false
+  },
+  {
+    "page": "howto",
+    "size": "390",
+    "w": 390,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 390,
+      "inner": 390
+    },
+    "pass": false
+  },
+  {
+    "page": "howto",
+    "size": "414",
+    "w": 414,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"\" vs navwrap"
+    ],
+    "scroll": {
+      "scrollW": 414,
+      "inner": 414
+    },
+    "pass": false
+  },
+  {
+    "page": "howto",
+    "size": "540",
+    "w": 540,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"\" vs navwrap",
+      "overlap scroll H1 y=19 navwrap",
+      "overlap scroll H1 y=83 drawer",
+      "overlap scroll H1 y=19 navwrap",
+      "overlap scroll H1 y=83 drawer",
+      "overlap scroll H2 y=34 navwrap",
+      "overlap scroll H2 y=34 navwrap"
+    ],
+    "scroll": {
+      "scrollW": 540,
+      "inner": 540
+    },
+    "pass": false
+  },
+  {
+    "page": "howto",
+    "size": "673",
+    "w": 673,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"\" vs navwrap",
+      "overlap scroll H1 y=60 navwrap",
+      "overlap scroll H1 y=48 navwrap",
+      "overlap scroll H1 y=49 navwrap",
+      "overlap scroll H2 y=34 navwrap",
+      "overlap scroll H2 y=34 navwrap",
+      "overlap scroll H2 y=34 navwrap",
+      "overlap scroll H2 y=14 navwrap",
+      "overlap scroll H2 y=20 drawer"
+    ],
+    "scroll": {
+      "scrollW": 673,
+      "inner": 673
+    },
+    "pass": false
+  },
+  {
+    "page": "howto",
+    "size": "768",
+    "w": 768,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"Enquire Now\" vs navwrap",
+      "overlap scroll H1 y=40 navwrap",
+      "overlap scroll H1 y=28 navwrap",
+      "overlap scroll H1 y=28 navwrap",
+      "overlap scroll H2 y=34 navwrap",
+      "overlap scroll H2 y=34 navwrap",
+      "overlap scroll H2 y=34 navwrap",
+      "overlap scroll H2 y=34 navwrap"
+    ],
+    "scroll": {
+      "scrollW": 768,
+      "inner": 768
+    },
+    "pass": false
+  },
+  {
+    "page": "howto",
+    "size": "884",
+    "w": 884,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"Enquire Now\" vs navwrap",
+      "overlap scroll H1 y=52 navwrap",
+      "overlap scroll H1 y=40 navwrap",
+      "overlap scroll H1 y=40 navwrap",
+      "overlap scroll H2 y=8 navwrap",
+      "overlap scroll H2 y=8 navwrap",
+      "overlap scroll H2 y=8 navwrap",
+      "overlap scroll H2 y=38 navwrap"
+    ],
+    "scroll": {
+      "scrollW": 884,
+      "inner": 884
+    },
+    "pass": false
+  },
+  {
+    "page": "howto",
+    "size": "1024",
+    "w": 1024,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"Enquire Now\" vs navwrap",
+      "overlap scroll H1 y=25 navwrap",
+      "overlap scroll H1 y=25 navwrap",
+      "overlap scroll H1 y=25 navwrap",
+      "overlap scroll H2 y=20 navwrap",
+      "overlap scroll H2 y=20 navwrap",
+      "overlap scroll H2 y=20 navwrap",
+      "overlap scroll H2 y=32 navwrap",
+      "overlap scroll H2 y=10 drawer"
+    ],
+    "scroll": {
+      "scrollW": 1024,
+      "inner": 1024
+    },
+    "pass": false
+  },
+  {
+    "page": "howto",
+    "size": "1114",
+    "w": 1114,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"Enquire Now\" vs navwrap",
+      "overlap scroll H2 y=24 navwrap",
+      "overlap scroll H2 y=24 navwrap",
+      "overlap scroll H2 y=24 navwrap"
+    ],
+    "scroll": {
+      "scrollW": 1114,
+      "inner": 1114
+    },
+    "pass": false
+  },
+  {
+    "page": "howto",
+    "size": "1280",
+    "w": 1280,
+    "h": 800,
+    "fails": [
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"Enquire Now\" vs navwrap",
+      "overlap scroll H2 y=24 navwrap",
+      "overlap scroll H2 y=24 navwrap",
+      "overlap scroll H2 y=24 navwrap"
+    ],
+    "scroll": {
+      "scrollW": 1280,
+      "inner": 1280
+    },
+    "pass": false
+  },
+  {
+    "page": "howto",
+    "size": "740x360",
+    "w": 740,
+    "h": 360,
+    "fails": [
+      "tap 38x38 \"Open menu\"",
+      "tap 38x38 \"Close menu\"",
+      "overlap load A \"Enquire Now\" vs navwrap",
+      "overlap scroll H2 y=6 navwrap",
+      "overlap scroll H2 y=29 drawer",
+      "overlap scroll H2 y=34 navwrap",
+      "overlap scroll H2 y=34 navwrap"
+    ],
+    "scroll": {
+      "scrollW": 740,
+      "inner": 740
+    },
+    "pass": false
+  }
+]
