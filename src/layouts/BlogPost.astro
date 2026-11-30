@@ -5,6 +5,9 @@ const title = frontmatter?.title ?? 'AccrualOS Blog';
 const description = frontmatter?.description ?? '';
 const brand = frontmatter?.brand ?? 'AccrualOS by Sharktech Global';
 const image = frontmatter?.image ?? '';
+const imageAlt = frontmatter?.imageAlt || title;
+const imageWidth = frontmatter?.imageWidth;
+const imageHeight = frontmatter?.imageHeight;
 ---
 
 <Layout title={`${title} — AccrualOS Blog`} description={description}>
@@ -16,7 +19,7 @@ const image = frontmatter?.image ?? '';
       <span class="bpost-brand">{brand}</span>
       {image && (
         <figure class="bpost-cover">
-          <img src={image} alt={title} loading="eager" onerror="this.closest('.bpost-cover').style.display='none'" />
+          <img src={image} alt={imageAlt} width={imageWidth} height={imageHeight} loading="eager" onerror="this.closest('.bpost-cover').style.display='none'" />
         </figure>
       )}
       <div class="bpost-body">

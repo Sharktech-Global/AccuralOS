@@ -56,6 +56,8 @@ Create standard request lists for common jobs. Record what has been requested, w
 
 Use agreed reminder timing instead of asking staff to remember every follow-up. Escalate exceptions to a person when repeated reminders do not resolve the issue.
 
+A full cycle for income tax returns is set out in [tax return reminders for clients](/blog/tax-return-reminders-for-clients).
+
 ## 7. Recurring work
 
 For repeatable services, create standard workflow templates with owners, due dates, dependencies and checkpoints. This improves consistency across the team.
