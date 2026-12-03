@@ -1,0 +1,10 @@
+Image: /blog/engagement-letter-for-accounting-services.webp
+Source page: https://www.pexels.com/photo/a-person-examining-documents-8296970/
+Photographer: Mikhail Nilov
+Source file: https://images.pexels.com/photos/8296970/pexels-photo-8296970.jpeg
+Licence: Pexels Licence, https://www.pexels.com/license/
+Licence notes: Pexels states that photos can be downloaded and used for free, including on a website or blog. Attribution is not required. The photo was not used to imply endorsement.
+Downloaded: 3 December 2026
+Pexels description: Accountant analyzing financial documents with a calculator on a desk.
+Alt text used on the page: Person reviewing printed financial documents with a pen and a calculator at a desk.
+Crop: resized to 1600 by 1067 and saved as WebP. No logos were added.
