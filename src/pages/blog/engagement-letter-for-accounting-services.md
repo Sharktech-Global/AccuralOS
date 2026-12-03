@@ -55,7 +55,7 @@ Include the purpose of the letter, the scope, the output, who is responsible for
 
 Reissue the letter when the client is relying on terms you are no longer working to. A new financial year is a sound time to review a recurring job. The Tax Practitioners Board recommends that review regularly, preferably each year. If the terms still stand, reconfirm them in writing. If they do not, send a new letter.
 
-A new recipient of client information needs consent under Code item 6. In NSW, a new company, trust or sole trader needs its own letter unless you have agreed otherwise.
+A new recipient of client information needs consent under Code item 6. Each new company, trust or sole trader is a separate client, so name it in the letter or give it its own letter.
 
 ## How can the practice collect a signed copy without an email chase?
 
