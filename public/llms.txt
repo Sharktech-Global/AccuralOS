@@ -58,3 +58,4 @@ Who is behind AccrualOS? AccrualOS is built by Sharktech Global. Dainu Devis, CE
 - [Smart Accounting CRM](https://accrualos.com.au/blog/smart-accounting-crm-client-management-automation): From first enquiry to client management
 - [What Should an Accounting Practice Automate First?](https://accrualos.com.au/blog/what-accounting-practice-automate-first): Twelve high-value opportunities
 - [Xero, MYOB and QuickBooks](https://accrualos.com.au/blog/xero-myob-quickbooks-smart-automation-accountants): Smart automation around existing accounting software
+- [Engagement letter for accounting services](https://accrualos.com.au/blog/engagement-letter-for-accounting-services): How an Australian accounting or bookkeeping practice writes, tracks and stores an engagement letter
